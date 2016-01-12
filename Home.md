@@ -10,6 +10,8 @@ environment modification. Leveraging service discovery automation and load balan
 multiple service instances can be easily deployed to the platform with full redundancy and without
 manual intervention.
 
+## Architecture
+
 
 ## Considerations and Benefits:
 Stability: The approach should be simple and repeatable. The platform should be stable and
@@ -19,7 +21,7 @@ services are clustered without single point of failure. Failed services will be 
 Services and their dependencies and isolated by containers.
 Security: All customer facing API are secured with SSL and password protection.
 Agility: Service can be dynamically deployed and migrated to another host. Seamless upgrades are norm.
-Capacity Management: Addition nodes can be dynamically added or removed from the mesosslave farm.
+Capacity Management: Addition nodes can be dynamically added or removed from the mesos slave farm.
 Infrastructure Agnostic: The reference architect can be deployed on AWS, Bare Metals and Virtual servers.
 
 
